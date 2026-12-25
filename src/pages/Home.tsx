@@ -25,18 +25,7 @@ const Home = () => (
       </Link>
     </section>
     <div className="hero-art">
-      {heroImage ? (
-        <img src={`${import.meta.env.BASE_URL}${heroImage}`} alt="Student at a laptop" />
-      ) : (
-        <div className="asset-slot" data-asset="hero">
-          Hello
-          <br />
-          Bonjour
-          <br />
-          Привіт
-        </div>
-      )}
-      <div className="laptop" aria-hidden="true" />
+      <img src={`${import.meta.env.BASE_URL}hero.png`} alt="Student with a laptop" />
     </div>
     <ul className="numbers">
       {stats.map(([value, label]) => (
