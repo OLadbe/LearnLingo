@@ -1,7 +1,4 @@
 import { Link } from 'react-router-dom';
-
-const heroImage = import.meta.env.VITE_HERO_IMAGE;
-
 const stats = [
   ['32,000 +', 'Experienced tutors'],
   ['300,000 +', '5-star tutor reviews'],
