@@ -1,0 +1,35 @@
+{
+  "name": "learnlingo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "format": "prettier --write .",
+    "assets": "curl -fL -o public/hero.png https://www.figma.com/api/mcp/asset/002f7966-ae07-474d-a461-a4f400c70fcd/2c2379c3ec57d668.png"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "^5.3.1",
+    "@hookform/resolvers": "^7.0.27",
+    "firebase": "^13.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "react-router-dom": "^7.18.8",
+    "yup": "^1.7.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  },
+  "allowScripts": {
+    "@firebase/util@1.15.4": true,
+    "protobufjs@7.6.6": true
+  }
+}

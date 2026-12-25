@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "teachers": { ".read": true, ".write": false },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        "profile": {
+          ".write": "auth != null && auth.uid === $uid",
+          ".validate": "newData.hasChildren(['name', 'email'])"
+        },
+        "favorites": {
+          "$teacherId": {
+            ".write": "auth != null && auth.uid === $uid",
+            ".validate": "newData.val() === true && root.child('teachers').child($teacherId).exists()"
+          }
+        }
+      }
+    }
+  }
+}
